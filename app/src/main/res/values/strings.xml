@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Dorami-App</string>
+    <string name="welcome">Welcome to <font color="#e6a340"><b>Dorami</b></font>, your effortless way to organize todos and make every day productive.</string>
+    <string name="letsgo">Lets get started</string>
+    <string name="navigation_drawer_open">Open Navigation</string>
+    <string name="navigation_drawer_close">Close Navigation</string>
+
+</resources>

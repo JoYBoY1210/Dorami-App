@@ -1,0 +1,58 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".OnBoardingActivity">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="261dp"
+        android:layout_height="216dp"
+        android:layout_marginTop="56dp"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="logo"
+        android:src="@drawable/cattwo"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/welcomeTextView"
+        />
+
+    <TextView
+        android:id="@+id/welcomeTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/welcome"
+        android:textAlignment="center"
+        android:fontFamily="@font/tektur_semibold"
+        android:textColor="#FDD48F"
+        android:textSize="26sp"
+        android:lineSpacingExtra="8dp"
+        android:padding="22dp"
+        app:layout_constraintTop_toBottomOf="@id/imageView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/LetsGoButton"
+        />
+
+    <Button
+        android:id="@+id/LetsGoButton"
+        android:layout_width="220dp"
+        android:layout_height="54dp"
+        android:layout_marginBottom="48dp"
+        android:text="@string/letsgo"
+        app:iconPadding="0dp"
+        app:cornerRadius="50dp"
+        android:fontFamily="@font/tektur_bold"
+        android:textSize="18sp"
+        android:backgroundTint="#FDD48F"
+        android:textColor="#4B366B"
+        app:layout_constraintTop_toBottomOf="@id/welcomeTextView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
